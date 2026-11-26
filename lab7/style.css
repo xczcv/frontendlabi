@@ -1,0 +1,23 @@
+.goods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 20px;
+}
+.goods article img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+.goods h3 {
+  margin: 0.7rem 0 0.3rem;
+}
+.goods p {
+  margin: 0;
+}
+.goods {
+  margin-bottom: 3rem;
+}
+#films,
+#film-list {
+  width: fit-content;
+}

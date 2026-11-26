@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Основи Front-end технологій · Назарчук О. А. · ІО-42</title>
+    <link rel="stylesheet" href="assets/base.css">
+    <style>
+      .directory {max-width: 1100px; margin: 0 auto; padding: clamp(16px, 4vw, 52px);}
+      .masthead {display: flex; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; font-size: .9rem;}
+      .cover {display: grid; grid-template-columns: 1.2fr 1fr; background: #203f40; color: #fff;}
+      .cover h1 {align-self: center; margin: 0; padding: clamp(22px, 4vw, 50px); font-size: clamp(2.45rem, 5vw, 4rem);}
+      .cover img {width: 100%; height: 240px; object-fit: cover; object-position: 50% 71%;}
+      nav h2 {margin: 1.5rem 0 1rem;}
+      .labs {display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 2rem; margin: 0; padding: 0; list-style: none;}
+      .labs li {margin: 0; border-top: 1px solid #becdc4;}
+      .labs a {display: flex; align-items: center; gap: 1rem; min-height: 62px; padding: .6rem .25rem; text-decoration: none;}
+      .labs a:hover, .labs a:focus-visible {background: #eaf0e9; text-decoration: underline;}
+      .labs span {color: #566b63; font-variant-numeric: tabular-nums;}
+      @media (max-width: 650px) {
+        .cover, .labs {grid-template-columns: 1fr;}
+        .cover img {height: 145px;}
+        .labs a {min-height: 50px;}
+      }
+    </style>
+  </head>
+  <body>
+    <main class="directory">
+      <header class="masthead"><strong>Олександр Назарчук</strong><span>ІО-42</span></header>
+      <div class="cover"><h1>Основи Front-end технологій</h1><img src="assets/sunset.jpg" alt="Захід сонця над Которською затокою"></div>
+      <nav aria-labelledby="labs-title">
+        <h2 id="labs-title">Лабораторні роботи</h2>
+        <ol class="labs">
+          <li><a href="lab1/"><span>01</span> Особиста сторінка HTML5</a></li>
+          <li><a href="lab2/"><span>02</span> Таблиця і прапор засобами CSS</a></li>
+          <li><a href="lab3/"><span>03</span> Верстка на float і Flexbox</a></li>
+          <li><a href="lab4/"><span>04</span> Події та керування зображеннями</a></li>
+          <li><a href="lab5/"><span>05</span> Перевірка форми й події миші</a></li>
+          <li><a href="lab6/"><span>06</span> Отримання даних з API</a></li>
+          <li><a href="lab7/"><span>07</span> Компоненти React і галерея товарів</a></li>
+          <li><a href="lab8/"><span>08</span> Адаптивний фотощоденник Котора</a></li>
+        </ol>
+      </nav>
+    </main>
+  </body>
+</html>

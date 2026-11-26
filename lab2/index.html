@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Котор, лабораторна робота, вебтехнології">
+    <meta
+      name="description"
+      content="Таблиці та перетворення CSS. Основи Front-end технологій.">
+    <title>Назарчук Олександр Андрійович · ІО-42 · ЛР 2 · варіант 9</title>
+    <link rel="stylesheet" href="../assets/base.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+        text-align: center;
+      }
+      tr {
+        height: 42px;
+      }
+      @media (max-width: 600px) {
+        table {
+          font-size: clamp(0.75rem, 3.6vw, 1rem);
+        }
+        tr {
+          height: 60px;
+        }
+      }
+      td {
+        border: 1px solid #232a2a;
+        background-color: inherit;
+        overflow-wrap: anywhere;
+      }
+      .narrow {
+        width: 12.5%;
+      }
+      tr:first-child {
+        background: #098f8f;
+        color: #071513;
+      }
+      tr:nth-child(2) {
+        background: #f5f509;
+        color: #171700;
+      }
+      tr:first-child:hover {
+        color: #098f8f;
+        background: #071513;
+      }
+      tr:nth-child(2):hover {
+        color: #f5f509;
+        background: #171700;
+      }
+      .given {
+        border-right: 0;
+      }
+      .family {
+        border-left: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bar">
+      <strong>Front-end / ІО-42</strong><span>Лабораторна 02</span>
+    </header>
+    <main class="sheet">
+      <h1>Таблиця і прапор</h1>
+      <table aria-label="Відомості про роботу">
+        <colgroup>
+          <col>
+          <col>
+          <col>
+          <col class="narrow">
+          <col class="narrow">
+        </colgroup>
+        <tbody>
+          <tr>
+            <td rowspan="2" colspan="2">Назарчук</td>
+            <td class="given">Олександр</td>
+            <td colspan="2" class="family">Андрійович</td>
+          </tr>
+          <tr>
+            <td rowspan="2">ІО-42</td>
+            <td rowspan="3">ЛР 2</td>
+            <td rowspan="3">9</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+      <h2>Прапор Японії</h2>
+      <div class="flags">
+        <figure>
+          <div class="flag pos"></div>
+          <figcaption>Позиціювання</figcaption>
+        </figure>
+        <figure>
+          <div class="flag transform"></div>
+          <figcaption>Трансформація</figcaption>
+        </figure>
+      </div>
+    </main>
+  </body>
+</html>

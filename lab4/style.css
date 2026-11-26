@@ -1,0 +1,11 @@
+#films,
+#film-list {
+  width: fit-content;
+  padding: 0.35rem 0.8rem;
+}
+#film-list {
+  padding-left: 2.2rem;
+}
+.album figure {
+  max-width: 100%;
+}

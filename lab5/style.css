@@ -1,0 +1,46 @@
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+}
+form {
+  display: grid;
+  gap: 0.28rem;
+}
+form input {
+  border: 1px solid #83968f;
+  border-radius: 4px;
+  padding: 0.5rem;
+}
+form small {
+  margin-bottom: 0.6rem;
+  color: #52665e;
+}
+input[aria-invalid="true"] {
+  border: 2px solid #a5212d;
+  background: #ffebeb;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+}
+td {
+  text-align: center;
+  padding: 0.6rem 0;
+  border: 1px solid #92a29b;
+}
+td:nth-child(3) {
+  font-weight: 500;
+}
+tr:nth-child(2) td:nth-child(3) {
+  outline: 2px solid #18564c;
+  outline-offset: -2px;
+  cursor: pointer;
+}
+@media (max-width: 700px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Котор, лабораторна робота, вебтехнології">
+    <meta
+      name="description"
+      content="Перевірка форми. Основи Front-end технологій.">
+    <title>Назарчук Олександр Андрійович · ІО-42 · ЛР 5 · варіант 14 / 9</title>
+    <link rel="stylesheet" href="../assets/base.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="bar">
+      <strong>Front-end / ІО-42</strong><span>Лабораторна 05</span>
+    </header>
+    <main class="sheet">
+      <h1>Події та форми</h1>
+      <div class="columns">
+        <section>
+          <h2>Перевірка даних</h2>
+          <form novalidate>
+            <label for="name">ПІБ</label
+            ><input
+              id="name"
+              name="name"
+              placeholder="Коваль А.Б."
+              aria-describedby="name-hint"
+              required><small id="name-hint">Формат: Коваль А.Б.</small
+            ><label for="phone">Телефон</label
+            ><input
+              id="phone"
+              name="phone"
+              placeholder="(050)-123-45-67"
+              aria-describedby="phone-hint"
+              required><small id="phone-hint">Формат: (050)-123-45-67</small
+            ><label for="card">ID-картка</label
+            ><input
+              id="card"
+              name="card"
+              placeholder="АБ №123456"
+              aria-describedby="card-hint"
+              required><small id="card-hint">Формат: АБ №123456</small
+            ><label for="birth">Дата народження</label
+            ><input
+              id="birth"
+              name="birth"
+              placeholder="19.02.2007"
+              aria-describedby="birth-hint"
+              required><small id="birth-hint">Формат: 19.02.2007</small
+            ><label for="email">Електронна пошта</label
+            ><input
+              id="email"
+              name="email"
+              placeholder="sample@inbox.com"
+              aria-describedby="email-hint"
+              required><small id="email-hint">Формат: sample@inbox.com</small
+            ><button>Перевірити</button>
+            <p id="status" role="status"></p>
+          </form>
+        </section>
+        <section>
+          <h2>Палітра клітинок</h2>
+          <label>Колір <input type="color" id="paint" value="#82c9ab"></label>
+          <p>Клітинка 9: наведи курсор, натисни один раз або двічі.</p>
+          <table aria-label="Палітра 6 на 6">
+            <tr>
+              <td>1</td>
+              <td>2</td>
+              <td>3</td>
+              <td>4</td>
+              <td>5</td>
+              <td>6</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>8</td>
+              <td>9</td>
+              <td>10</td>
+              <td>11</td>
+              <td>12</td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>14</td>
+              <td>15</td>
+              <td>16</td>
+              <td>17</td>
+              <td>18</td>
+            </tr>
+            <tr>
+              <td>19</td>
+              <td>20</td>
+              <td>21</td>
+              <td>22</td>
+              <td>23</td>
+              <td>24</td>
+            </tr>
+            <tr>
+              <td>25</td>
+              <td>26</td>
+              <td>27</td>
+              <td>28</td>
+              <td>29</td>
+              <td>30</td>
+            </tr>
+            <tr>
+              <td>31</td>
+              <td>32</td>
+              <td>33</td>
+              <td>34</td>
+              <td>35</td>
+              <td>36</td>
+            </tr>
+          </table>
+        </section>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

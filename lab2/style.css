@@ -1,0 +1,35 @@
+.flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.flags figure {
+  margin: 0;
+}
+.flag {
+  position: relative;
+  width: 210px;
+  height: 140px;
+  border: 1px solid #303635;
+  background: white;
+}
+.flag:before {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  width: 84px;
+  height: 84px;
+  background: #bc002d;
+}
+.pos:before {
+  inset: 0;
+  margin: auto;
+}
+.transform:before {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+figcaption {
+  margin-top: 0.4rem;
+}

@@ -1,0 +1,239 @@
+body {
+  background: #fff;
+  color: #263137;
+}
+.cover {
+  min-height: 76vh;
+  color: white;
+  background:
+    linear-gradient(0deg, #18262dcc, #1e293159),
+    url(../assets/sunset.jpg) center 68% / cover;
+}
+.cover nav,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.1rem 7%;
+  gap: 1rem;
+}
+.cover a,
+footer a {
+  color: inherit;
+  text-decoration: none;
+}
+.brand {
+  font:
+    italic bold 2.4rem Georgia,
+    serif;
+}
+.brand span,
+.lead h1 span {
+  color: #ffd15a;
+}
+nav div {
+  display: flex;
+  gap: 1.8rem;
+}
+.lead {
+  text-align: center;
+  padding: clamp(3rem, 12vh, 8rem) 18px 6rem;
+}
+.lead h1 {
+  font:
+    bold clamp(3.6rem, 9vw, 7rem)/1 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+}
+.lead p {
+  font-size: 1.25rem;
+}
+.lead a {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  margin: 0.3rem;
+  font-weight: 650;
+}
+.ghost {
+  border: 2px solid white;
+}
+.lead a.gold,
+.diary button {
+  background: #ffd15a;
+  color: #253037;
+  border: 2px solid #ffd15a;
+}
+main > section {
+  text-align: center;
+}
+main h2 {
+  font:
+    700 clamp(1.7rem, 3.2vw, 2.7rem)/1.12 Georgia,
+    serif;
+  margin: 0 0 1.3rem;
+}
+.pad,
+.night {
+  padding: 4.7rem max(5vw, calc((100vw - 1080px) / 2));
+}
+.pad > p,
+.quote p {
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+.trio,
+.strip,
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.markers b {
+  padding: 0.85rem;
+  border-bottom: 3px solid #d99444;
+}
+.markers b:nth-child(2) {
+  border-color: #b5676d;
+}
+.markers b:nth-child(3) {
+  border-color: #705287;
+}
+#gallery {
+  background: #f3f3ee;
+  padding-top: 3rem;
+}
+.strip {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+.strip figure {
+  margin: 0;
+  position: relative;
+}
+.strip img {
+  width: 100%;
+  height: clamp(180px, 24vw, 370px);
+  object-fit: cover;
+}
+.strip figcaption {
+  position: absolute;
+  bottom: 0;
+  color: white;
+  background: #18252bc9;
+  padding: 4px 14px;
+}
+.quote {
+  background: #614b76;
+  color: white;
+  padding: 4rem 1rem;
+}
+.quote p {
+  font:
+    italic 1.55rem/1.45 Georgia,
+    serif;
+}
+.night {
+  background: #23343b;
+  color: white;
+}
+.stories article {
+  text-align: left;
+  background: white;
+  color: #263137;
+}
+.stories img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.stories article div {
+  padding: 1.3rem;
+}
+.stories h3 {
+  margin-top: 0;
+}
+.stories summary {
+  cursor: pointer;
+  color: #635321;
+  font-weight: bold;
+}
+.numbers {
+  background: #f4c346;
+  padding: 2rem 8%;
+  gap: 0;
+}
+.numbers div + div {
+  border-left: 1px solid #75631c;
+}
+.numbers strong {
+  display: block;
+  font:
+    700 2.5rem Georgia,
+    serif;
+}
+.details img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: auto;
+}
+.diary {
+  background: #f5f4ed;
+}
+.diary form {
+  max-width: 650px;
+  margin: auto;
+  text-align: left;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.diary label { display: grid; gap: 4px; }
+.diary input, .diary textarea { width: 100%; padding: .6rem; border: 1px solid #89978f; background: white; }
+.diary .message, .diary button { grid-column: 1 / -1; }
+.diary textarea {
+  font: inherit;
+  min-height: 95px;
+  padding: 0.6rem;
+}
+.diary button {
+  justify-self: end;
+}
+footer {
+  background: #242a2c;
+  color: white;
+}
+@media (max-width: 650px) {
+  .diary form { grid-template-columns: 1fr; }
+  .cover nav {
+    align-items: flex-start;
+  }
+  .cover nav div {
+    font-size: 0.87rem;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+  }
+  .trio {
+    grid-template-columns: 1fr;
+  }
+  .strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pad,
+  .night {
+    padding: 2.8rem 1.2rem;
+  }
+  .cover {
+    min-height: 60vh;
+  }
+  .numbers {
+    font-size: 0.8rem;
+  }
+  footer {
+    flex-wrap: wrap;
+  }
+  .markers {
+    gap: 0.2rem;
+  }
+}

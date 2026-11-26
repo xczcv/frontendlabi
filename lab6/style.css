@@ -1,0 +1,18 @@
+#people {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 18px;
+}
+article {
+  border-top: 2px solid #1b665a;
+  background: white;
+  padding: 24px;
+}
+article img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+}
+article p {
+  margin: 0.3rem 0;
+}
